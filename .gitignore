@@ -1,0 +1,12 @@
+.pio/
+.vscode/
+.idea/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.log
+*.tmp
+*.bak
+
